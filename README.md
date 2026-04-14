@@ -100,6 +100,29 @@ Generated files:
 streamlit run app.py
 ```
 
+## Deploy (Recommended)
+
+### Streamlit Community Cloud (live app)
+
+1. Go to Streamlit Community Cloud and sign in with GitHub.
+2. Create a new app from this repository.
+3. Set `app.py` as the main file.
+4. Deploy and copy the generated public URL.
+
+### GitHub Pages (project landing page)
+
+This repository includes a static landing page at `docs/index.html`.
+
+Use GitHub Pages with:
+- Branch: `main`
+- Folder: `/docs`
+
+After enabling, your project page URL is:
+
+`https://j4ke-b.github.io/swiggy-smartchoice-offer-optimizer/`
+
+You can then add your Streamlit live app URL to the landing page.
+
 ## Notes on Data Limitations
 
 This dataset is restaurant-level and does not contain user/order/cohort campaign logs.
